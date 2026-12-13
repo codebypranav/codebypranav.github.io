@@ -8,8 +8,12 @@ export default function Home() {
         <p>
           Hi, I&apos;m Pranav! I&apos;m a software engineer at{' '}
           <a href="https://www.ford.com/" target="_blank" rel="noopener noreferrer" className="link">Ford</a>
-          , where I build full-stack applications, machine learning models, and AI agents. I graduated from Michigan State University in December 2024 with a degree in Computer Science, after interning a few summers as a SWE at{' '}
+          , where I build full-stack applications, machine learning models, and AI agents. I graduated from{' '}
+          <a href="https://msu.edu/" target="_blank" rel="noopener noreferrer" className="link">Michigan State University</a>
+          {' '}in December 2024 with a degree in Computer Science, after interning a few summers as a SWE at{' '}
           <a href="https://www.vanguard.com/" target="_blank" rel="noopener noreferrer" className="link">Vanguard</a>
+          . Before college, I attended the{' '}
+          <a href="https://www.iatoday.org/" target="_blank" rel="noopener noreferrer" className="link">International Academy (Central/Okma)</a>
           . These days, I&apos;m most interested in manufacturing, robotics, energy, and practical AI. If you&apos;re working on something in those areas, or just want to swap ideas, feel free to reach out through my{' '}
           <Link href="/contact" className="link">contact page</Link>
           .
